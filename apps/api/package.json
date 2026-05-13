@@ -1,0 +1,8 @@
+{
+  "name": "@repo/api",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc"
+  }
+}
